@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Redesign concept for Avenue Orchard in Eau Claire, Wisconsin — family-owned orchard offering seasonal apples, pears, cider, and small-batch pantry goods."
+  />
+  <title>Avenue Orchard — Fresh From Our Family to Yours | Eau Claire, WI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Avenue Orchard Home">
+        <span class="brand-wordmark">Avenue Orchard</span>
+        <span class="brand-location">Eau Claire, Wisconsin</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#products" class="nav-link">Our Products</a></li>
+          <li><a href="#gallery" class="nav-link">From the Orchard</a></li>
+          <li><a href="#visit" class="nav-link">Visit Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#visit" class="btn btn-primary btn-sm">Visit the Orchard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&fit=crop&w=1800&q=80"
+          alt="Placeholder apple orchard trees in warm sunlight"
+          class="hero-img"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Family-Owned Since 2007 · 6700 US Highway 53, Eau Claire</p>
+        <h1 id="hero-heading">Avenue Orchard — Fresh From Our Family to Yours.</h1>
+        <p class="hero-subtitle">
+          Over twenty varieties of crisp Wisconsin apples, pears, fresh-pressed cider, and
+          small-batch homemade jams, butters, and sauces just south of Eau Claire.
+        </p>
+        <div class="hero-actions">
+          <a href="#visit" class="btn btn-primary">Visit the Orchard</a>
+          <a href="#products" class="btn btn-secondary-light">Explore Our Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Avenue Orchard -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=1200&q=80"
+            alt="Placeholder fresh red orchard apples in a wooden crate"
+            class="editorial-img"
+          />
+          <p class="photo-caption">Concept placeholder image — replace with official Avenue Orchard photography.</p>
+        </div>
+
+        <div class="about-copy">
+          <span class="section-label">About Avenue Orchard</span>
+          <h2 id="about-heading">We’re not your average orchard.</h2>
+          <p>
+            Established in 2007 on the site of the former Apple Tree Inn just south of Eau Claire,
+            Avenue Orchard is owned and operated by Ron and Shelly Knutson and family.
+          </p>
+          <p>
+            Give us a call, text, or email ahead of your visit with what you’re looking for, and
+            we’ll gladly have your order ready when you stop by. Whether it’s a quick weekly pickup
+            or a special celebration, we’re always happy to help make your occasions a success.
+          </p>
+
+          <div class="about-facts">
+            <div class="fact-item">
+              <span class="fact-value">20+</span>
+              <span class="fact-label">Apple Varieties</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-value">2007</span>
+              <span class="fact-label">Family-Owned in Eau Claire</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-value">Small-Batch</span>
+              <span class="fact-label">Canned Goods &amp; Cider</span>
+            </div>
+          </div>
+
+          <div class="section-cta">
+            <a href="#experience" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section (Static Clean Grid — No Marquee Animation) -->
+    <section class="section products-section" id="products" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">From Orchard &amp; Pantry</span>
+            <h2 id="products-heading">Our Products</h2>
+          </div>
+          <p class="section-intro">
+            Seasonal fruit, fresh cider, and small-batch homemade staples harvested and prepared
+            across the growing season.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter products by category">
+          <button type="button" class="filter-tab is-active" data-category="all" role="tab" aria-selected="true">
+            All Offerings
+          </button>
+          <button type="button" class="filter-tab" data-category="fruit" role="tab" aria-selected="false">
+            Apples &amp; Pears
+          </button>
+          <button type="button" class="filter-tab" data-category="cider" role="tab" aria-selected="false">
+            Cider &amp; Treats
+          </button>
+          <button type="button" class="filter-tab" data-category="pantry" role="tab" aria-selected="false">
+            Jams, Butters &amp; Sauces
+          </button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="fruit">
+            <div class="product-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1576179635662-9d1983e97e1e?auto=format&fit=crop&w=900&q=80"
+                alt="Placeholder crisp orchard apples"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Early, Mid &amp; Late Season</span>
+              <h3>Orchard Apple Varieties</h3>
+              <p>
+                More than twenty varieties including Honeycrisp, Haralred, Sweet Sixteen, McIntosh,
+                and Red Delicious for fresh snacking, baking, and sauce making.
+              </p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="fruit">
+            <div class="product-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=80"
+                alt="Placeholder orchard pears"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Seasonal Harvest</span>
+              <h3>Orchard Pears</h3>
+              <p>
+                Tender, juicy pears grown during the orchard season for fresh eating and seasonal
+                kitchen recipes.
+              </p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cider">
+            <div class="product-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80"
+                alt="Placeholder amber apple cider in glass"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Fresh &amp; Seasonal</span>
+              <h3>Fresh Apple Cider</h3>
+              <p>
+                Pressed from orchard apples with crisp, balanced flavor for family tables and
+                autumn gatherings.
+              </p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="pantry">
+            <div class="product-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=900&q=80"
+                alt="Placeholder jars of fruit preserves and spreads"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Small-Batch Canned</span>
+              <h3>Jams, Jellies &amp; Butters</h3>
+              <p>
+                Homemade fruit preserves, apple butters, sauces, and pie fillings canned in small
+                batches with quality ingredients.
+              </p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cider">
+            <div class="product-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=900&q=80"
+                alt="Placeholder orchard snacks and pantry items"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Orchard Selection</span>
+              <h3>Freeze-Dried Treats</h3>
+              <p>
+                Crisp, shelf-friendly freeze-dried orchard snacks ready for lunchboxes, road trips,
+                and gifts.
+              </p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="pantry">
+            <div class="product-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=900&q=80"
+                alt="Placeholder harvest basket"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-meta">Call, Text or Email Ahead</span>
+              <h3>Pre-Orders &amp; Special Requests</h3>
+              <p>
+                Let us know the varieties or quantities you need ahead of time and we’ll have your
+                order packed and ready when you drop by.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="photo-caption center-caption">
+          Concept placeholder photography shown for design layout — replace with actual Avenue Orchard product photos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Orchard Experience -->
+    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container experience-grid">
+        <div class="experience-copy">
+          <span class="section-label">The Orchard Experience</span>
+          <h2 id="experience-heading">Unwind among the trees south of Eau Claire.</h2>
+          <p>
+            Spend an unhurried hour or an afternoon in a quiet, family-friendly country setting.
+            Stroll the orchard grounds, enjoy the picnic area and yard games, visit the orchard
+            animals, and pick up fresh seasonal favorites.
+          </p>
+          <ul class="experience-list">
+            <li>Pre-picked apples and seasonal picking opportunities during harvest</li>
+            <li>Picnic area, yard games, and orchard animals for family visits</li>
+            <li>Welcoming setting for weekend outings, photography, and special orders</li>
+          </ul>
+          <div class="section-cta">
+            <a href="#visit" class="btn btn-primary">Plan Your Orchard Visit</a>
+          </div>
+        </div>
+
+        <div class="experience-media">
+          <img
+            src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&fit=crop&w=1100&q=80"
+            alt="Placeholder sunlit rural orchard rows"
+            class="editorial-img"
+          />
+          <p class="photo-caption">Concept placeholder photograph illustrating a country orchard walk.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- From the Orchard Photo Gallery (Replaces Testimonials) -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Visual Story</span>
+            <h2 id="gallery-heading">From the Orchard</h2>
+          </div>
+          <p class="section-intro">
+            A clean editorial gallery designed to showcase real snapshots of your harvest, cider
+            pressing, pantry shelves, and family visits.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-wide">
+            <img
+              src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&fit=crop&w=1200&q=80"
+              alt="Placeholder orchard rows at harvest"
+            />
+            <figcaption>Orchard rows and harvest trees along US Highway 53</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=900&q=80"
+              alt="Placeholder freshly picked red apples"
+            />
+            <figcaption>Freshly picked seasonal apple varieties</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80"
+              alt="Placeholder poured apple cider"
+            />
+            <figcaption>Fresh-pressed apple cider</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item-wide">
+            <img
+              src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=1200&q=80"
+              alt="Placeholder small-batch jarred preserves"
+            />
+            <figcaption>Small-batch jams, jellies, apple butters, and sauces</figcaption>
+          </figure>
+        </div>
+
+        <p class="photo-caption center-caption">
+          Concept layout placeholder photos — ready to swap with Avenue Orchard's own farm and harvest photos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Visit Us & Demo Inquiry Section -->
+    <section class="section visit-section" id="visit" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Location &amp; Contact</span>
+            <h2 id="visit-heading">Visit Us</h2>
+          </div>
+          <p class="section-intro">
+            Located just south of Eau Claire along US Highway 53. Call, text, or email ahead for
+            current availability and pickup requests.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-details" id="contact">
+            <div class="detail-block">
+              <h3>Orchard Address</h3>
+              <p>
+                Avenue Orchard<br />
+                6700 US Highway 53<br />
+                Eau Claire, WI 54701
+              </p>
+            </div>
+
+            <div class="detail-block">
+              <h3>Call, Text or Email</h3>
+              <p>
+                Phone / Text: <a href="tel:+17155635874">(715) 563-5874</a><br />
+                Email: <a href="mailto:ronnieappleseed1@gmail.com">ronnieappleseed1@gmail.com</a><br />
+                Facebook:
+                <a
+                  href="https://www.facebook.com/avenueorchard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @avenueorchard
+                </a>
+              </p>
+            </div>
+
+            <div class="detail-block">
+              <h3>Seasonal Hours</h3>
+              <p>
+                Seasonal harvest and store hours vary throughout the year. Please reach out by
+                phone, text, or Facebook before making a special trip.
+              </p>
+            </div>
+
+            <div class="visit-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=6700+US+Highway+53,+Eau+Claire,+WI+54701"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Get Directions
+              </a>
+              <a href="tel:+17155635874" class="btn btn-outline">Call (715) 563-5874</a>
+            </div>
+          </div>
+
+        <form class="inquiry-form" id="inquiry-form" aria-label="Demo Orchard Inquiry Form">
+            <div class="demo-pill">Interactive Demo Preview</div>
+            <h3>Send an Order or Visit Inquiry</h3>
+            <p class="form-note">
+              Let us know what varieties or pantry items you need and when you plan to drop by.
+            </p>
+
+            <div class="field">
+              <label for="visitor-name">Name</label>
+              <input
+                id="visitor-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+                placeholder="Your full name"
+              />
+            </div>
+
+            <div class="field">
+              <label for="visitor-email">Email or Phone</label>
+              <input
+                id="visitor-email"
+                name="contact"
+                type="text"
+                autocomplete="email"
+                required
+                placeholder="you@example.com or (715) 555-0100"
+              />
+            </div>
+
+            <div class="field">
+              <label for="visitor-message">What Can We Have Ready for You?</label>
+              <textarea
+                id="visitor-message"
+                name="message"
+                rows="4"
+                autocomplete="off"
+                required
+                placeholder="e.g., Honeycrisp apples, fresh cider, or apple butter for weekend pickup..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Preview Inquiry</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-light">
+          <span class="brand-wordmark">Avenue Orchard</span>
+          <span class="brand-location">Eau Claire, Wisconsin</span>
+        </a>
+        <p class="footer-copy">
+          Family-owned orchard offering apples, pears, cider, and small-batch homemade products.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#gallery">From the Orchard</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>6700 US Highway 53, Eau Claire, WI 54701</li>
+          <li><a href="tel:+17155635874">(715) 563-5874</a></li>
+          <li><a href="mailto:ronnieappleseed1@gmail.com">ronnieappleseed1@gmail.com</a></li>
+          <li>
+            <a
+              href="https://www.facebook.com/avenueorchard"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook (@avenueorchard)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>Avenue Orchard — Website Redesign Concept Preview.</p>
+      <a href="#top" class="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
