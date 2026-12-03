@@ -36,26 +36,10 @@ avenue-orchard-redesign/
 └── README.md
 ```
 
-## 🚀 Running Locally
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project folder.
-3. Open `index.html` in your browser.
 
 No additional dependencies or installations are required.
 
-## ⚠️ Disclaimer
 
-This is an independent website redesign concept created for demonstration and portfolio purposes.
-
-It is not the official Avenue Orchard website and is not affiliated with or endorsed by the business.
-
-Business information, images, and website content should be verified and approved by the business before any production use.
 
 The inquiry form is currently a frontend demonstration and does not submit or store visitor information.
 
