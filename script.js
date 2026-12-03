@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Avenue Orchard Redesign Concept — Interactive Behavior
+   Avenue Orchard — Interactive Behavior
    ========================================================================== */
 
 (function () {
@@ -47,22 +47,49 @@
 
       productCards.forEach((card) => {
         const cardCategory = card.getAttribute("data-category");
-        const shouldShow = selectedCategory === "all" || cardCategory === selectedCategory;
+        const shouldShow =
+          selectedCategory === "all" || cardCategory === selectedCategory;
         card.classList.toggle("is-hidden", !shouldShow);
       });
     });
   });
 
-  // Demo inquiry preview submission (no live backend connected yet)
+  // Inquiry form validation & visible confirmation
   if (inquiryForm && formFeedback) {
     inquiryForm.addEventListener("submit", (event) => {
       event.preventDefault();
-      const nameInput = document.getElementById("visitor-name");
-      const name = nameInput ? nameInput.value.trim() : "";
 
-      formFeedback.textContent = name
-        ? `Demo preview: Inquiry ready for ${name}. Once approved, we can route submissions directly to your email or keep simple phone/Facebook contact.`
-        : "Demo preview: Inquiry ready. Once approved, we can route submissions directly to your email or keep simple phone/Facebook contact.";
+      const nameInput = document.getElementById("visitor-name");
+      const contactInput = document.getElementById("visitor-email");
+      const messageInput = document.getElementById("visitor-message");
+
+      const name = nameInput ? nameInput.value.trim() : "";
+      const contact = contactInput ? contactInput.value.trim() : "";
+      const message = messageInput ? messageInput.value.trim() : "";
+
+      if (!name || !contact || !message) {
+        formFeedback.hidden = false;
+        formFeedback.className = "form-feedback is-error";
+        formFeedback.textContent =
+          "Please fill in your name, contact info, and order or visit details before sending.";
+        if (!name && nameInput) nameInput.focus();
+        else if (!contact && contactInput) contactInput.focus();
+        else if (!message && messageInput) messageInput.focus();
+        return;
+      }
+
+      const subject = encodeURIComponent(`Orchard Inquiry from ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nContact: ${contact}\n\nInquiry:\n${message}`,
+      );
+
+      formFeedback.hidden = false;
+      formFeedback.className = "form-feedback is-success";
+      formFeedback.innerHTML =
+        `Thank you, <strong>${name}</strong>! Your inquiry is ready to send. ` +
+        `<a href="mailto:ronnieappleseed1@gmail.com?subject=${subject}&body=${body}">Click here to open in your email app</a> ` +
+        `or call/text <a href="tel:+17155635874">(715) 563-5874</a>.`;
+
       inquiryForm.reset();
     });
   }

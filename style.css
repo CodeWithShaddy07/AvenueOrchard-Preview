@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Avenue Orchard Redesign Concept — Stylesheet
+   Avenue Orchard — Stylesheet
    Palette: Deep Forest Green, Warm Cream, Muted Apple Red, Earthy Beige
    ========================================================================== */
 
@@ -111,17 +111,6 @@ h4 {
 }
 
 .section-cta {
-  margin-top: 24px;
-}
-
-.photo-caption {
-  margin-top: 10px;
-  font-size: 0.8rem;
-  color: var(--ink-muted);
-}
-
-.center-caption {
-  text-align: center;
   margin-top: 24px;
 }
 
@@ -288,7 +277,7 @@ h4 {
 /* Hero Section */
 .hero {
   position: relative;
-  min-height: 560px;
+  min-height: 540px;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -312,9 +301,9 @@ h4 {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(18, 40, 28, 0.88) 0%,
-    rgba(18, 40, 28, 0.7) 58%,
-    rgba(18, 40, 28, 0.44) 100%
+    rgba(18, 40, 28, 0.9) 0%,
+    rgba(18, 40, 28, 0.74) 58%,
+    rgba(18, 40, 28, 0.48) 100%
   );
 }
 
@@ -417,7 +406,7 @@ h4 {
   color: var(--ink-muted);
 }
 
-/* Products Section (Static Clean Grid) */
+/* Products Section */
 .products-section {
   background-color: var(--beige);
   border-top: 1px solid var(--beige-border);
@@ -595,7 +584,7 @@ h4 {
   border-top: 1px solid var(--beige-border);
 }
 
-/* Visit Us & Demo Inquiry Section */
+/* Visit Us & Inquiry Section */
 .visit-section {
   background-color: var(--beige);
   border-top: 1px solid var(--beige-border);
@@ -656,20 +645,6 @@ h4 {
   gap: 16px;
 }
 
-.demo-pill {
-  display: inline-block;
-  width: fit-content;
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-  color: var(--forest);
-  background-color: var(--beige);
-  border: 1px solid var(--beige-border);
-  padding: 4px 10px;
-  border-radius: var(--radius-subtle);
-}
-
 .inquiry-form h3 {
   font-size: 1.3rem;
   color: var(--forest);
@@ -712,10 +687,27 @@ h4 {
 }
 
 .form-feedback {
+  padding: 12px 14px;
+  border-radius: var(--radius-subtle);
   font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--forest);
-  min-height: 20px;
+  line-height: 1.5;
+}
+
+.form-feedback.is-success {
+  background-color: #e7f3ec;
+  border: 1px solid #9ec7ae;
+  color: var(--forest-deep);
+}
+
+.form-feedback.is-error {
+  background-color: #fbeae8;
+  border: 1px solid #e2a59e;
+  color: var(--apple-red-hover);
+}
+
+.form-feedback a {
+  font-weight: 700;
+  text-decoration: underline;
 }
 
 /* Footer */
@@ -785,19 +777,6 @@ h4 {
 
 /* Tablet & Desktop Breakpoints */
 @media (min-width: 768px) {
-  .hero-content {
-    padding: 80px 32px;
-  }
-
-  .hero h1 {
-    max-width: 19ch;
-  }
-
-  .hero-actions {
-    flex-direction: row;
-    align-items: center;
-    gap: 14px;
-  }
   .container {
     padding: 0 32px;
   }
@@ -810,6 +789,20 @@ h4 {
     flex-direction: row;
     align-items: flex-end;
     justify-content: space-between;
+  }
+
+  .hero-content {
+    padding: 80px 32px;
+  }
+
+  .hero h1 {
+    max-width: 19ch;
+  }
+
+  .hero-actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
   }
 
   .about-grid,
