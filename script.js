@@ -47,8 +47,7 @@
 
       productCards.forEach((card) => {
         const cardCategory = card.getAttribute("data-category");
-        const shouldShow =
-          selectedCategory === "all" || cardCategory === selectedCategory;
+        const shouldShow = selectedCategory === "all" || cardCategory === selectedCategory;
         card.classList.toggle("is-hidden", !shouldShow);
       });
     });
@@ -80,7 +79,7 @@
 
       const subject = encodeURIComponent(`Orchard Inquiry from ${name}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nContact: ${contact}\n\nInquiry:\n${message}`,
+        `Name: ${name}\nContact: ${contact}\n\nInquiry:\n${message}`
       );
 
       formFeedback.hidden = false;

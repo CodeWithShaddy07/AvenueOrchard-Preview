@@ -64,7 +64,7 @@ a {
   width: 100%;
   max-width: 1160px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 24px;
 }
 
 /* Typography */
@@ -778,7 +778,7 @@ h4 {
 /* Tablet & Desktop Breakpoints */
 @media (min-width: 768px) {
   .container {
-    padding: 0 32px;
+    padding: 0 48px;
   }
 
   .section {
@@ -792,7 +792,7 @@ h4 {
   }
 
   .hero-content {
-    padding: 80px 32px;
+    padding: 80px 48px;
   }
 
   .hero h1 {
